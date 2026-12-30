@@ -33,7 +33,7 @@ dependencies = [
 
 [project.optional-dependencies]
 test = [
-    "black==26.3.1",
+    "black==26.10.1",
     "check-manifest==0.49",
     "flake8",
     "flake8-pyproject",
